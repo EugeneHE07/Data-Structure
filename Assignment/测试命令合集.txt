@@ -1,0 +1,8 @@
+﻿---- 提供的输入案例 ----
+cd "输入案例\简单"; "--- got ---"; ..\..\ticket.exe; "--- expected ---"; Get-Content expected.txt; cd ..\..
+cd "输入案例\复杂"; "--- got ---"; ..\..\ticket.exe; "--- expected ---"; Get-Content expected.txt; cd ..\..
+
+---- 自建边界测试 ----
+cd "tests\先后退两个座位后新购票取最小座号"; "--- got ---"; ..\..\ticket.exe; "--- expected ---"; Get-Content expected.txt; cd ..\..
+cd "tests\多人候补按先后兑现且名单按座位排序"; "--- got ---"; ..\..\ticket.exe; "--- expected ---"; Get-Content expected.txt; cd ..\..
+cd "tests\退票者仍在候补被忽略"; "--- got ---"; ..\..\ticket.exe; "--- expected ---"; Get-Content expected.txt; cd ..\..

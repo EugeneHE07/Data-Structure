@@ -21,7 +21,7 @@ struct SeqQueue {
 
 Status InitQueue(SeqQueue &Q) {
     Q.maxSize = 100;
-    Q.data = (Tree*)malloc(Q.maxSize * sizezof(Tree));
+    Q.data = (Tree*)malloc(Q.maxSize * sizeof(Tree));
     if (!Q.data) return ERROR;
     Q.front = Q.rear = 0;
     return OK;
@@ -119,13 +119,13 @@ Status DestroyTree(Tree &T) {
 }
 
 int PrintLevel(Tree T, int i, int level = 1) {
-    if (!T || level > i) return 0;
+    if (!T || i < level) return 0;
     int cnt = 0;
     while (T) {
         if (level == i) {
             cout << T->data << ' ';
             ++cnt;
-        }else {
+        } else {
             cnt += PrintLevel(T->firstchild, i, level + 1);
         }
         T = T->nextbrother;
@@ -133,27 +133,30 @@ int PrintLevel(Tree T, int i, int level = 1) {
     return cnt;
 }
 
-int PrintLevel_NonRecursion(Tree T, int i) {
+int PrintLevel_NonRecursion(Tree &T, int i) {
     if (!T || i < 1) return 0;
     SeqQueue Q;
     if (!InitQueue(Q)) return 0;
     EnQueue(Q, T);
-    int level = 1, cnt = 0;
-    while(!QueueEmpty(Q) && level <= i) {
-        int len = (Q.rear - Q.front + Q.maxSize) % Q.maxSize;
-        for (int k = 0; k < len; ++k) {
-            Tree p;
+    int level = 1, cnt = 1;
+    while (!QueueEmpty(Q) && level <= i) {
+        int len = cnt;
+        cnt = 0;
+        for (int k = 0; k < len; k++) {
+            TreeNode *p;
             DeQueue(Q, p);
-            for (;p; p = p->nextbrother) {
-                if(level == i) {
+            while (p) {
+                if (level == i) {
                     cout << p->data << ' ';
-                    ++cnt;
-                }else if(p->firstchild) {
+                    cnt++;
+                } else if (p->firstchild) {
                     EnQueue(Q, p->firstchild);
+                    cnt++;
                 }
+                p = p->nextbrother;  // 必须向后移动兄弟指针
             }
         }
-        ++ level;
+        ++level;
     }
     DestroyQueue(Q);
     return cnt;

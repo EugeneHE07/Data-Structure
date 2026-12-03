@@ -1,0 +1,10 @@
+4
+8
+BUY a
+BUY b
+BUY c
+BUY d
+REFUND b
+REFUND d
+BUY e
+BUY f
