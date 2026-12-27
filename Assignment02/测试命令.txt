@@ -1,0 +1,44 @@
+﻿Assignment02 测试命令（PowerShell）
+说明：若 VS Code 终端当前位于 data-structure 根目录，请先执行第 0 步进入 Assignment02；已在 Assignment02 目录下则直接从第 1 步开始。
+
+---- 0. 进入 Assignment02 目录 ----
+cd Assignment02
+
+---- 1. 编译全部程序（-std=c++17） ----
+Push-Location "树"; try { g++ -std=c++17 Task01.cpp -o Task01.exe; g++ -std=c++17 Task02.cpp -o Task02.exe; Set-Location "..\图"; g++ -std=c++17 -O2 Graph.cpp -o Graph.exe } finally { Pop-Location }
+
+---- 2. 一键运行全部自动回归测试（树 + 小图） ----
+powershell -ExecutionPolicy Bypass -File .\test.ps1
+
+---- 3. 树大作业单项测试 ----
+# 题1 二叉树建树与非递归后序遍历（预期：cdbgfea）
+Push-Location "树"; try { .\Task01.exe 2.1.txt } finally { Pop-Location }
+
+# 题2 哈夫曼编码与解码校验（预期：Bytes = 8106, symbols = 70 / PASS）
+Push-Location "树"; try { .\Task02.exe 2.2.txt } finally { Pop-Location }
+
+# 边界：右单支树（预期：dcba）
+Push-Location "tests"; try { ..\树\Task01.exe right.txt } finally { Pop-Location }
+
+# 边界：单字符文档哈夫曼编解码（预期：Bytes = 3200, symbols = 1 / PASS）
+Push-Location "tests"; try { ..\树\Task02.exe single.txt } finally { Pop-Location }
+
+---- 4. 图大作业单项测试（真实数据集） ----
+# Yeast：DFS（预期：V = 3112, E = 12519 / DFS = 3112，输出 Yeast-1.txt）
+Push-Location "图"; try { .\Graph.exe yeast } finally { Pop-Location }
+
+# Patents：有界 BFS + 找 3 个 >=5 顶点的环（预期：BFS = 1000001 / Cycles = 3，约 15 秒）
+Push-Location "图"; try { .\Graph.exe patents } finally { Pop-Location }
+
+# eu2005：DFS + Prim 最小生成树 + Dijkstra 最短路（预期：weight = 1496301 / Distance = 13，约 8 秒）
+Push-Location "图"; try { .\Graph.exe eu2005 0 100 } finally { Pop-Location }
+
+# eu2005（交互输入自定义起终点）
+Push-Location "图"; try { .\Graph.exe eu2005 } finally { Pop-Location }
+
+---- 5. 图大作业小图验证（tests/small.graph） ----
+# 小图 DFS + MST + 最短路（预期：DFS = 5 / weight = 10 / Distance = 3, 0 -> 1 -> 2）
+Push-Location "tests"; try { ..\图\Graph.exe eu2005 0 2 small.graph } finally { Pop-Location }
+
+# 小图 BFS + 找环（预期：BFS = 5 / Cycles = 1）
+Push-Location "tests"; try { ..\图\Graph.exe patents small.graph } finally { Pop-Location }

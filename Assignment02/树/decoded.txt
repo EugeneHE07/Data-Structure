@@ -1,0 +1,95 @@
+# A Four‑Year Study Guide for Computer Science Undergraduates
+This guide is written for undergraduate students majoring in computer science. It provides a staged learning roadmap, practical advice on coursework, coding practice, projects, internships and career preparation, and helps you build a solid technical system within four years.
+
+## Introduction
+Computer science is not merely about learning programming languages. It combines mathematical reasoning, theoretical computing principles, system design and engineering practice. Many new CS students struggle because they only chase syntax or short‑term exam scores, ignoring core foundations and long‑term capability building. A clear four‑year plan can help you avoid detours, balance academics, hands‑on practice and career exploration, and prepare for software engineering jobs, research‑oriented postgraduate study or other computing‑related paths.
+
+## Year 1: Build Basic Foundations and Adapt to University Learning
+The main goal of the freshman year is to establish computational thinking, master one programming language, and complete prerequisite mathematics courses. Do not rush into advanced frameworks or trendy technologies at this stage.
+
+### Academic Courses
+- Core: Introductory programming (C / Python), discrete mathematics, calculus, linear algebra
+- General education: English, academic writing, basic computer literacy
+
+### Practical Tasks
+1. Master basic syntax, control flow, functions and simple data structures; finish small standalone programs instead of copying sample code.
+2. Learn to use version control (Git) and a code editor; form the habit of managing your own code.
+3. Start easy coding problems on platforms such as LeetCode or HackerRank, focusing on logical thinking rather than speed.
+4. Read introductory CS books and popular science articles to understand what computer science really covers.
+
+### Development Suggestions
+- Join programming clubs or student tech communities to communicate with peers.
+- Keep a reasonable GPA; good grades keep more options open for future internships and postgraduate applications.
+- Explore different subfields briefly: web development, AI, cybersecurity, embedded systems, without committing to one track too early.
+
+### Common Pitfalls
+Do not skip mathematics courses. Discrete math, linear algebra and calculus are the cornerstones of algorithms, machine learning and system theory. A weak math foundation will create huge barriers in later study.
+
+## Year 2: Consolidate Core CS Knowledge and Start Systematic Training
+Sophomore year is the most critical period for CS majors. Core professional courses begin, and you should combine theory with small projects.
+
+### Academic Courses
+- Core: Data structures and algorithms, computer architecture, object‑oriented programming, database fundamentals, probability and statistics
+- Electives: You may select introductory courses on web development, mobile development or cybersecurity according to interest.
+
+### Practical Tasks
+1. Complete structured algorithm training: arrays, linked lists, trees, graphs, sorting and searching. Steadily solve 100–200 classic algorithm problems.
+2. Build 2–3 complete small projects: personal website, simple backend service, database‑driven application or command‑line tool. Put all projects on GitHub with clear README documents.
+3. Learn one backend or frontend stack deeply (for example, Python + Flask / Django, or JavaScript + React).
+4. Try campus programming contests, such as ICPC school trials or university hackathons. Contests improve pressure resistance and problem analysis.
+
+### Development Suggestions
+- Identify your preliminary interest direction: software engineering, systems, AI, security, etc.
+- Talk with professors or senior students to learn about undergraduate research opportunities.
+- Start preparing resumes and build a simple portfolio page to display your projects.
+
+### Common Pitfalls
+Many students only memorize definitions for data structure exams but cannot implement them from scratch. Always write code for abstract concepts.
+
+## Year 3: Choose Specialization, Seek Internships and Deepen Expertise
+Junior year is the divergence point. You need to focus on your chosen track, gain real industry experience, and decide whether to go to work or apply for graduate school.
+
+### Academic Courses
+- Core: Operating systems, computer networks, software engineering
+- Advanced electives: artificial intelligence, machine learning, cloud computing, cybersecurity, compilers, distributed systems
+
+### Practical Tasks
+1. Apply for summer internships. Internships are the most valuable way to learn industrial standards, team collaboration and engineering specifications.
+2. Build a medium‑sized collaborative project: use teamwork, agile development, interface design and testing. This matches real workplace workflows.
+3. If targeting research: contact professors, join research groups, read academic papers, try literature reviews or small research sub‑tasks.
+4. Continue algorithm review; technical interviews for software jobs heavily test DSA, OS and computer networks.
+
+### Development Suggestions
+- If you plan to pursue a master’s or PhD: maintain high GPA, prepare GRE / TOEFL if needed, find research supervisors early and collect recommendation letters.
+- If you plan to enter the job market: polish your resume, practice mock interviews, study system design questions, and keep updating your GitHub portfolio.
+- Learn soft skills: technical presentation, requirement communication, code review and documentation writing.
+
+### Common Pitfalls
+Do not blindly follow hot trends. For example, if you choose AI, you still need solid linear algebra, statistics and programming ability; trendy frameworks cannot replace fundamentals.
+
+## Year 4: Capstone, Job Hunting or Graduate Admission
+Senior year integrates all previous knowledge. Your main energy goes to the graduation project (capstone), job applications or postgraduate admission procedures.
+
+### Academic Tasks
+- Complete the senior capstone project or thesis. A high‑quality capstone can be used in interviews or graduate applications.
+- Finish remaining required courses and electives, meet all graduation credit requirements.
+
+### Career‑Oriented Arrangement
+1. Job seekers: Concentrate on interview preparation, submit applications continuously, attend campus recruitment, and compare offers carefully.
+2. Graduate applicants: Finalize research proposals, submit applications, attend interviews with universities, and track admission results.
+3. Keep your portfolio alive: clean old projects, add demonstration videos and architecture descriptions, and organize GitHub repositories neatly.
+
+### Long‑term Habits to Keep
+- Maintain technical reading habits: official documentation, engineering blogs, conference papers.
+- Keep coding regularly; technical ability decays quickly without practice.
+- Learn computing ethics, privacy rules and professional norms.
+
+## General Principles for All Four Years
+1. **Theory and practice together**: CS is an engineering discipline. Passing exams is not equal to mastering skills.
+2. **Focus on fundamentals**: Programming frameworks change fast, but algorithms, OS, networks and mathematics remain stable for decades.
+3. **Build visibility**: GitHub, portfolio and project records are more persuasive than certificates in most technical interviews.
+4. **Learn to collaborate**: Real software is built by teams. Learn Git workflow, code review and communication.
+5. **Balance your body and mentality**: CS learning is intensive. Arrange rest and avoid long‑term burnout.
+
+## Conclusion
+A successful CS undergraduate journey is not measured only by grades or how many frameworks you have learned. It is about forming rigorous computational thinking, mastering reusable core knowledge, accumulating verifiable practical experience, and finding a suitable direction for yourself. If you follow this roadmap, you will graduate with confidence whether you step into the software industry or continue academic research.
